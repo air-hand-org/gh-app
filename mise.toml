@@ -1,5 +1,5 @@
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 "go:github.com/nammn/go-licenses/v2" = "v2.0.0-20261112100153-bbc4f3dc8815"
 
 [env]
