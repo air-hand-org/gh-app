@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.3](https://github.com/air-hand-org/gh-app/compare/v0.8.2...v0.8.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#119](https://github.com/air-hand-org/gh-app/issues/119)) ([2ad94ec](https://github.com/air-hand-org/gh-app/commit/2ad94ec96058bdd6225163a92071d678bbd40f32))
+* **deps:** update module github.com/google/go-github/v93 to v94 ([#155](https://github.com/air-hand-org/gh-app/issues/155)) ([ad122bf](https://github.com/air-hand-org/gh-app/commit/ad122bfad4de46689111ff32ed628cdc8581c086))
+
 ## [0.8.2](https://github.com/air-hand-org/gh-app/compare/v0.8.1...v0.8.2) (2026-11-14)
 
 
