@@ -5,8 +5,7 @@ import (
 	"fmt"
 
 	"github.com/cockroachdb/errors"
-	"github.com/google/go-github/v93/github"
-	"golang.org/x/oauth2"
+	"github.com/google/go-github/v94/github"
 )
 
 // Identity is the authenticated App's bot account and Git commit identity.
@@ -33,7 +32,7 @@ func (r *identityResolver) Resolve(ctx context.Context, clientID, privateKeyPath
 	if err != nil {
 		return Identity{}, err
 	}
-	appClient, err := github.NewClient(github.WithHTTPClient(oauth2.NewClient(ctx, source)))
+	appClient, err := github.NewClient(github.WithTokenSource(source))
 	if err != nil {
 		return Identity{}, err
 	}

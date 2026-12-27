@@ -5,9 +5,8 @@ import (
 
 	"github.com/air-hand-org/gh-app/internal/token/githubapp"
 	"github.com/cockroachdb/errors"
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 	"github.com/jferrl/go-githubauth"
-	"golang.org/x/oauth2"
 )
 
 //go:generate moq -out gen_token_generator_moq_test.go . InstallationIDGetter
@@ -52,11 +51,7 @@ func (g *installationTokenGenerator) New(ctx context.Context, owner string, clie
 		return "", err
 	}
 
-	client, err := github.NewClient(
-		github.WithHTTPClient(
-			oauth2.NewClient(ctx, appTokenSource),
-		),
-	)
+	client, err := github.NewClient(github.WithTokenSource(appTokenSource))
 	if err != nil {
 		return "", err
 	}
